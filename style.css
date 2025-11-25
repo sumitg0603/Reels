@@ -98,3 +98,6 @@ overflow: scroll;
     justify-content: center;
     flex-direction: column;
 }
+icons> h4,.icons>i{
+  pointer-events: none;
+}
